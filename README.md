@@ -16,16 +16,16 @@
 </p>
 
 <p align="center">
-  <a href="#overview">Overview</a> Â·
-  <a href="#architecture">Architecture</a> Â·
-  <a href="#getting-started">Getting started</a> Â·
-  <a href="#pipeline-entrypoints">Entrypoints</a> Â·
+  <a href="#overview">Overview</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#getting-started">Getting started</a> ·
+  <a href="#pipeline-entrypoints">Entrypoints</a> ·
   <a href="#limitations">Limitations</a>
 </p>
 
 ## Overview
 
-This repository implements a compiler for the UDF language on top of the CDK infrastructure used at Instituto Superior TÃ©cnico. It covers lexical analysis, grammar-driven AST construction, symbol-table-driven type checking and `auto` inference, and visitor-based XML and postfix backends, including primitive, pointer, functional, and tensor constructs.
+This repository implements a compiler for the UDF language on top of the CDK infrastructure used at Instituto Superior Técnico. It covers lexical analysis, grammar-driven AST construction, symbol-table-driven type checking and `auto` inference, and visitor-based XML and postfix backends, including primitive, pointer, functional, and tensor constructs.
 
 See the official [UDF Language Reference Manual](https://web.tecnico.ulisboa.pt/~david.matos/w/pt/index.php/Compiladores/Projecto_de_Compiladores/Projecto_2024-2025/Manual_de_Refer%C3%AAncia_da_Linguagem_UDF) for the language specification.
 
@@ -119,7 +119,7 @@ Course test inputs and expected outputs are not distributed in this repository, 
 
 ## Project origins
 
-Developed for the **Compilers** course at Instituto Superior TÃ©cnico, University of Lisbon.
+Developed for the **Compilers** course at Instituto Superior Técnico, University of Lisbon.
 
 ## License
 
