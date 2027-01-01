@@ -1,0 +1,26 @@
+# Build artifacts (aligned with Makefile clean target)
+*.o
+*.d
+.makedeps
+/udf
+
+# Flex / Bison generated sources
+udf_scanner.cpp
+*.tab.c
+*.tab.h
+*.output
+
+# CDK generated headers
+.auto/all_nodes.h
+.auto/visitor_decls.h
+
+# Local test outputs
+*.xml
+*.asm
+*.out
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
